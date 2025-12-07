@@ -1,0 +1,2 @@
+Copyright (c) 2025 Ruby
+All rights reserved.

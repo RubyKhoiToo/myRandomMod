@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "myfirstmod",
+  "version": "${version}",
+  "name": "myFirstMod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/myfirstmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.memakemod.myfirstmod.client.MyfirstmodDataGenerator"
+    ],
+    "client": [
+      "org.memakemod.myfirstmod.client.MyfirstmodClient"
+    ],
+    "main": [
+      "org.memakemod.myfirstmod.Myfirstmod"
+    ]
+  },
+  "mixins": [
+    "myfirstmod.mixins.json",
+    {
+      "config": "myfirstmod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
